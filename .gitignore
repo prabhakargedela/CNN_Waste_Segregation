@@ -1,0 +1,14 @@
+# Dataset
+data.zip
+Waste_Classification/data/
+
+# Trained models
+*.keras
+*.h5
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python temporary files
+__pycache__/
+*.pyc
